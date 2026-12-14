@@ -22,6 +22,7 @@ React 19 + Vite (`src/`), API Node thuần + SQLite `node:sqlite` (`server/`). T
 9. Lịch đã hủy không chặn đặt trùng giờ: kiểm trùng giờ chỉ xét `status = 'booked'`.
 10. Mọi chữ hiện cho người dùng, kể cả thông báo lỗi từ API, bằng tiếng Việt.
 11. Người dùng duy nhất là `Nam` (đặt cứng, chưa có đăng nhập); `Lịch của tôi` chỉ hiện lịch có `owner = 'Nam'`.
+12. Bấm chuột vào mục menu không hiện viền focus đen của trình duyệt: dùng `:focus-visible` (viền đỏ chỉ hiện khi dùng phím Tab).
 
 ## Không được làm
 
